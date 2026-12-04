@@ -1,0 +1,88 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "AC Repair & Service",
+      "category": "Cooling",
+      "price": 2500,
+      "unit": "visit",
+      "icon": "❄️",
+      "desc": "Gas check, deep cleaning and repair by trained technicians."
+    },
+    {
+      "id": 2,
+      "name": "Plumbing",
+      "category": "Repairs",
+      "price": 1200,
+      "unit": "visit",
+      "icon": "🚰",
+      "desc": "Leaks, taps, geysers, blocked drains and fittings."
+    },
+    {
+      "id": 3,
+      "name": "Electrician",
+      "category": "Repairs",
+      "price": 1000,
+      "unit": "visit",
+      "icon": "💡",
+      "desc": "Wiring, switches, fans, breakers and light fittings."
+    },
+    {
+      "id": 4,
+      "name": "Home Deep Cleaning",
+      "category": "Cleaning",
+      "price": 6000,
+      "unit": "home",
+      "icon": "🧹",
+      "desc": "Kitchen, bathrooms, floors and windows, top to bottom."
+    },
+    {
+      "id": 5,
+      "name": "Sofa & Carpet Cleaning",
+      "category": "Cleaning",
+      "price": 3500,
+      "unit": "set",
+      "icon": "🛋️",
+      "desc": "Shampoo and vacuum wash with fast drying."
+    },
+    {
+      "id": 6,
+      "name": "Painting",
+      "category": "Renovation",
+      "price": 9000,
+      "unit": "room",
+      "icon": "🎨",
+      "desc": "Interior and exterior painting with clean finishing."
+    },
+    {
+      "id": 7,
+      "name": "Carpenter",
+      "category": "Renovation",
+      "price": 1500,
+      "unit": "visit",
+      "icon": "🪚",
+      "desc": "Doors, cabinets, beds and furniture repair."
+    },
+    {
+      "id": 8,
+      "name": "Pest Control",
+      "category": "Cleaning",
+      "price": 4500,
+      "unit": "home",
+      "icon": "🐜",
+      "desc": "Safe spray for cockroaches, termites and mosquitoes."
+    }
+  ],
+  "bookings": [],
+  "clients": [
+    {
+      "id": 1796397842482,
+      "name": "Shazia Arfeen",
+      "phone": "12334556788",
+      "email": "shaziaarfeen067@gmail.com",
+      "address": "abc",
+      "notes": "",
+      "createdAt": "2026-12-04T15:24:02.482Z"
+    }
+  ]
+}
