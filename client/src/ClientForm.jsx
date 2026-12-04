@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 
-const API = "http://localhost:5000/api";
+const API = "/api";
 
 const initialForm = {
   name: "",
